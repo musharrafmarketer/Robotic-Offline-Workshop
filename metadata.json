@@ -1,0 +1,6 @@
+{
+  "name": "Chennai Robotics Workshop",
+  "description": "A highly-polished, premium, responsive landing page for Chennai’s premier offline AI & Robotics student workshop, featuring interactive showcases of the 3 take-home projects, a live registration & enquiry engine, and an offline lead dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
